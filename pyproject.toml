@@ -1,0 +1,15 @@
+[project]
+name = "poe2-army-builder"
+version = "1.0.0"
+description = "Read-only desktop planner for Path of Exile 2: Conquerors of Wraeclast armies: composition, counter matrix, recruit costs, and commander tracker."
+requires-python = ">=3.12"
+license = { file = "LICENSE.md" }
+authors = [{ name = "PoE2ArmyBuilder Contributors" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0,<9"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
